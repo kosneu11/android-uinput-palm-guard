@@ -1,0 +1,8 @@
+build/
+palmguard
+*.o
+*.log
+*.log.old
+*.pid
+magisk/config
+.DS_Store

@@ -1,0 +1,13 @@
+# Palm Guard configuration (hot-reloaded on: kill -HUP <pid>)
+# Dimensions are in logical screen pixels; sensor sub-pixel scaling is detected automatically.
+
+enabled=1
+edge_zone_px=110
+narrow_edge_px=65
+commit_margin_px=20
+kb_y_min_px=1850
+kb_edge_inner_px=35
+kb_max_hold_ms=120
+palm_major_thd=28
+palm_width_thd=28
+debug=0

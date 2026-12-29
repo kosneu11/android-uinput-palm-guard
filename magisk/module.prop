@@ -1,0 +1,6 @@
+id=palmguard
+name=Palm Guard (evdev edge palm filter)
+version=v1.0
+versionCode=1
+author=Stepan Kosnevich
+description=Zero-overhead native C daemon filtering accidental edge palm contacts (1..N points) via evdev EVIOCGRAB and /dev/uinput while keeping edge gestures instant.
